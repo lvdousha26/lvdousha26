@@ -1,8 +1,8 @@
-I'm a third-year undergraduate majoring in Data Science and Big Data Technology at China University of Petroleum (Beijing), and a former OIer/ACMer.
+I'm a third-year undergrad majoring in Data Science and Big Data Technology at China University of Petroleum (Beijing), and a former competitive programmer (OI/ICPC).
 
-My interests are still fairly scattered, but they mostly fall somewhere within AI. I'm not drawn to directions where the SOTA can't be reproduced.
+My interests are still fairly scattered, mostly falling somewhere within AI. I'm not drawn to areas where SOTA results aren't reproducible.
 
-Open to internships, RA positions, and direct PhD opportunities.
+Open to internships, RA positions, and PhD opportunities.
 
 ---
 
