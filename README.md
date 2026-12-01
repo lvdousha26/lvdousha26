@@ -10,7 +10,7 @@ Open to internships, RA positions, and PhD opportunities (including Engineering 
 
 兴趣还比较发散，大致是 AI 领域。不太想去 SOTA 基本都复现不出的方向。
 
-正在寻找实习、RA 以及直博机会。
+正在寻找实习、RA 以及直博机会。接受工程博，放养和严格毕业要求。
 
 <sub>[Open Source](contributions.md)<br>[vLLM](contributions.md#vllm) · [cs-self-learning](contributions.md#cs-self-learning) · [Open-Source-Dashboard](contributions.md#open-source-dashboard) · [HelloAgents](contributions.md#helloagents) · [LLaMA-Factory](contributions.md#llama-factory)</sub>
 
